@@ -16,7 +16,7 @@
 #define FIRESTORE_CORE_INTERFACEFORSWIFT_API_COLLECTION_STAGE_H_
 
 #include <string>
-#include "stage.h"
+#include "Firestore/core/interfaceForSwift/api/stage.h"
 
 namespace firebase {
 namespace firestore {

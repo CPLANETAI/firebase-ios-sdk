@@ -17,7 +17,7 @@
 
 #include <memory>
 
-#include "pipeline_source.h"
+#include "Firestore/core/interfaceForSwift/api/pipeline_source.h"
 
 namespace firebase {
 namespace firestore {
