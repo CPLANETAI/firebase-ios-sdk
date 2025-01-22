@@ -12,17 +12,26 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#include "Firestore/core/interfaceForSwift/api/collection_stage.h"
-#include <iostream>
+#include "Firestore/core/src/api/pipeline_source.h"
+
+#include <string>
+
+#include "Firestore/core/src/api/collection_stage.h"
+#include "Firestore/core/src/api/document_reference.h"
+#include "Firestore/core/src/api/firestore.h"
 
 namespace firebase {
 namespace firestore {
 
 namespace api {
 
-Collection::Collection(std::string collection_path)
-    : collection_path_(collection_path) {
-  std::cout << "Calling Pipeline Collection ctor" << std::endl;
+PipelineSource::PipelineSource(std::shared_ptr<Firestore> firestore)
+    : firestore_(firestore) {
+  std::cout << "PipelineSource constructs" << std::endl;
+}
+
+Pipeline PipelineSource::GetCollection(std::string collection_path) const {
+  return {firestore_, Collection{collection_path}};
 }
 
 }  // namespace api

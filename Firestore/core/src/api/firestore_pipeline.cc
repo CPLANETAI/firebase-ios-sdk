@@ -12,17 +12,22 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#include "Firestore/core/interfaceForSwift/api/stage.h"
+#include "Firestore/core/src/api/firestore_pipeline.h"
+
+#include <memory>
+
+#include "Firestore/core/src/api/firestore.h"
 
 namespace firebase {
 namespace firestore {
 
 namespace api {
 
-Stage::Stage() {
+PipelineSource FirestorePipeline::pipeline(
+    std::shared_ptr<Firestore> firestore) {
+  return firestore->pipeline();
 }
 
 }  // namespace api
-
 }  // namespace firestore
 }  // namespace firebase

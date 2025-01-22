@@ -19,7 +19,7 @@
 #include <string>
 #include <vector>
 
-#include "Firestore/core/interfaceForSwift/api/pipeline.h"
+#include "Firestore/core/src/api/pipeline.h"
 
 namespace firebase {
 namespace firestore {

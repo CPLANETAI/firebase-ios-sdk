@@ -18,8 +18,8 @@
 #include <functional>
 #include <memory>
 #include <vector>
-#include "Firestore/core/interfaceForSwift/api/pipeline_result.h"
-#include "Firestore/core/interfaceForSwift/api/stage.h"
+#include "Firestore/core/src/api/pipeline_result.h"
+#include "Firestore/core/src/api/stage.h"
 
 namespace firebase {
 namespace firestore {
